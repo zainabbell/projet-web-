@@ -1,0 +1,327 @@
+/* ==========================================================================
+   HomeCare Role Dashboards (Sidebar, Topbar, KPIs, Tables, Matching, SVG)
+   ========================================================================== */
+.dash-shell {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    background: var(--bg-warm);
+}
+
+.sidebar {
+    background: var(--navy-950);
+    color: #e2e8f0;
+    padding: 1.25rem 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.sidebar .brand {
+    color: #ffffff;
+    padding: 0.25rem 0.5rem 1.25rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    margin-bottom: 1rem;
+}
+
+.role-tag {
+    display: inline-block;
+    margin: 0 0.5rem 1rem;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    background: rgba(20, 184, 166, 0.18);
+    color: #99f6e4;
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.sidebar-nav {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.25rem;
+}
+
+.sidebar-nav a {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.65rem 0.8rem;
+    border-radius: var(--radius-sm);
+    color: #cbd5e1;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.94rem;
+    transition: background-color var(--transition), color var(--transition);
+}
+
+.sidebar-nav a:hover,
+.sidebar-nav a.active {
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+}
+
+.sidebar-nav a.active {
+    border-left: 3px solid var(--teal-500);
+}
+
+.sidebar-footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding-top: 1rem;
+    margin-top: 1.5rem;
+}
+
+.dash-main {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.dash-topbar {
+    background: #ffffff;
+    border-bottom: 1px solid var(--border);
+    padding: 0.95rem 1.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.dash-topbar h1 {
+    margin: 0;
+    font-size: 1.35rem;
+    color: var(--navy-900);
+}
+
+.topbar-user {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    font-size: 0.9rem;
+}
+
+.dash-content {
+    padding: 1.75rem;
+    max-width: 1280px;
+    width: 100%;
+}
+
+/* KPI Stat Cards */
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+}
+
+.kpi-card {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 1.15rem 1.25rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.kpi-label {
+    font-size: 0.83rem;
+    color: var(--text-muted);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.kpi-value {
+    font-size: 1.85rem;
+    font-weight: 800;
+    color: var(--navy-900);
+    margin-top: 0.35rem;
+    line-height: 1.1;
+}
+
+.kpi-card.kpi-teal .kpi-value { color: var(--teal-700); }
+.kpi-card.kpi-amber .kpi-value { color: var(--amber-600); }
+
+/* Data Tables */
+.table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+}
+
+table.data-table th,
+table.data-table td {
+    padding: 0.8rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    vertical-align: middle;
+}
+
+table.data-table th {
+    background: #f8fafc;
+    color: var(--navy-900);
+    font-weight: 700;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+table.data-table tbody tr:hover {
+    background: #f9fbfd;
+}
+
+/* Panels & Split Layouts */
+.panel {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 1.4rem;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 1.5rem;
+}
+
+.panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.panel-header h2 {
+    margin: 0;
+    font-size: 1.12rem;
+    color: var(--navy-900);
+}
+
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    align-items: end;
+    margin-bottom: 1.25rem;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 2.5rem 1.5rem;
+    color: var(--text-muted);
+    background: #ffffff;
+    border: 1px dashed var(--border);
+    border-radius: var(--radius-md);
+}
+
+/* Technician Matching Cards */
+.match-card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 1.15rem;
+    background: #ffffff;
+    margin-bottom: 0.9rem;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 1rem;
+    align-items: center;
+}
+
+.match-card.top-match {
+    border-color: var(--teal-600);
+    background: #f7fefc;
+}
+
+.score-pill {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--teal-700);
+    text-align: right;
+}
+
+.score-bars {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.65rem;
+    margin-top: 0.75rem;
+}
+
+.score-metric {
+    background: var(--bg-muted);
+    padding: 0.45rem 0.6rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.8rem;
+}
+
+.score-bar-track {
+    height: 6px;
+    background: #dce2ea;
+    border-radius: 999px;
+    margin-top: 0.3rem;
+    overflow: hidden;
+}
+
+.score-bar-fill {
+    height: 100%;
+    background: var(--teal-600);
+}
+
+/* Slot availability pills */
+.slot-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin-top: 0.5rem;
+}
+
+.slot-box {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 0.7rem;
+    font-size: 0.86rem;
+}
+
+.slot-box.slot-free {
+    background: var(--teal-50);
+    border-color: #99f6e4;
+}
+
+.slot-box.slot-busy {
+    background: var(--red-50);
+    border-color: #fecaca;
+}
+
+/* SVG Charts */
+.chart-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.loading-note {
+    font-size: 0.88rem;
+    color: var(--teal-700);
+    font-weight: 600;
+}
+
+.dash-menu-btn {
+    display: none;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 0.4rem 0.65rem;
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--navy-900);
+}

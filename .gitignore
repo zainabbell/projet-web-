@@ -1,0 +1,13 @@
+# Sensitive local configuration (never commit real DB passwords)
+config/config.php
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Temporary uploads or cache
+public/uploads/*
+!public/uploads/.gitkeep

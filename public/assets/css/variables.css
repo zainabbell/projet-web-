@@ -1,0 +1,41 @@
+/* ==========================================================================
+   HomeCare Design System Variables
+   Palette: Deep Navy, Warm Off-White, Teal Positive, Soft Gray, Amber/Red
+   ========================================================================== */
+:root {
+    --navy-950: #09192e;
+    --navy-900: #0f2744;
+    --navy-800: #173860;
+    --navy-700: #214c80;
+    --navy-100: #e7eef6;
+
+    --teal-700: #0f766e;
+    --teal-600: #0d9488;
+    --teal-500: #14b8a6;
+    --teal-50:  #ecfdf9;
+
+    --bg-warm:  #f7f6f2;
+    --bg-card:  #ffffff;
+    --bg-muted: #f1f3f5;
+
+    --text-main:  #142030;
+    --text-muted: #4a596c;
+    --text-light: #64748b;
+    --border:     #dce2ea;
+
+    --amber-600: #c25e00;
+    --amber-50:  #fff7ed;
+    --red-700:   #b91c1c;
+    --red-600:   #dc2626;
+    --red-50:    #fef2f2;
+    --blue-700:  #1d4ed8;
+    --blue-50:   #eff6ff;
+
+    --font-sans: 'Inter', 'Segoe UI', Roboto, -apple-system, BlinkMacSystemFont, sans-serif;
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 16px;
+    --shadow-sm: 0 1px 3px rgba(15, 39, 68, 0.06);
+    --shadow-md: 0 8px 24px rgba(15, 39, 68, 0.08);
+    --transition: 0.2s ease;
+}
